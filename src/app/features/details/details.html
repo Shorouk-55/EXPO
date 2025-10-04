@@ -1,0 +1,25 @@
+<header class="p-4 mt-8">
+    <div class="md:w-1/2 mx-auto border p-4 rounded-2xl bg-gray-100 shadow-md">
+        <h1 class="text-center text-xl font-semibold capitalize">User's Details</h1>
+    </div>
+</header>
+
+<main class="p-4">
+    <article class="md:w-3/4 mx-auto border p-6 rounded-2xl bg-gray-50 shadow-lg mt-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <p class="capitalize"><span class="font-semibold">ID:</span> {{ id() }}</p>
+            <p class="capitalize"><span class="font-semibold">Name:</span> {{ user?.name }}</p>
+
+            <p class="capitalize"><span class="font-semibold">Email:</span> {{ user?.email }}</p>
+            <p class="capitalize"><span class="font-semibold">Phone:</span> {{ user?.phone }}</p>
+
+            <p class="capitalize"><span class="font-semibold">Username:</span> {{ user?.username }}</p>
+            <p class="capitalize"><span class="font-semibold">Website:</span> {{ user?.website }}</p>
+
+            <p class="capitalize md:col-span-2">
+                <span class="font-semibold">Address:</span>
+                {{ user?.address?.street }} {{ user?.address?.city }}
+            </p>
+        </div>
+    </article>
+</main>
